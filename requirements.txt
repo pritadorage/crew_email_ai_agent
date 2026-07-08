@@ -1,0 +1,13 @@
+crewai
+crewai-tools
+langchain
+langchain-community
+langchain-openai
+chromadb
+openai
+pypdf
+tiktoken
+python-dotenv
+ddgs
+textblob
+sentence-transformers
